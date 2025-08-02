@@ -1,0 +1,22 @@
+<div class="row">
+        <div class="col-md-12">
+            <nav class="navbar d-flex navbar-expand-md p-3 navbar-dark gradient-custom-2">
+                <a href="/user"><img src="2.png" alt="" width="100px" height="80px"></a>
+                <ul class="navbar-nav">
+                    <li class="nav-item ms-5 mt-3 "><a routerLink="/user/fictional" class="nav-link text-white">Fictional</a></li>
+                    <li class="nav-item ms-5 mt-3 "><a routerLink="/user/Non-fictional" class="nav-link text-white">Non-Fictional</a></li>
+                    <li class="nav-item ms-5 mt-3 "><a routerLink="/user/Educational" class="nav-link text-white">Academic / Educational</a></li>
+                    <li class="nav-item ms-5 mt-3 "><a routerLink="/user/Children" class="nav-link text-white">Children’s Books</a></li>
+                    <li class="nav-item ms-5 mt-3 "><a routerLink="/user/Religious"  class="nav-link text-white">Religious / Spiritual</a></li>
+                    <li class="nav-item ms-5 mt-3 "><a routerLink="/user/Comics"  class="nav-link text-white">Others</a></li>
+                    <li class="nav-item ms-3 mt-3 x-icon"><input class="form-control me-2" type="search" placeholder="Search books..." aria-label="Search"></li>
+                    <li class="nav-item ms-3 dropdown"><a href="" class="nav-link text-white fs-2" data-bs-toggle="dropdown"><i class="fa-solid fa-circle-user"></i></a>
+                    <ul class="dropdown-menu">
+                    <li> <a routerLink="/user/myorder" class="dropdown-item">My orders</a></li>
+                    <li> <a href="" class="dropdown-item">Logout</a></li></ul>
+                    <li class="nav-item ms-3 mt-2 "><a routerLink="/user/userview" class="nav-link text-white fs-3"><i class="fa-solid fa-cart-shopping  position-absolute"></i><span class="badge bg-danger position-absolute start-90 top-30 rounded-pill translate-middle " style="font-size: 0.6rem; padding:2px 6px; min-width: 18px;">{{len}}</span></a></li>
+                </ul>                          
+            </nav>
+        </div><br><br><br><br><br>
+        <router-outlet></router-outlet>
+    </div>

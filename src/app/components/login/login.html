@@ -1,0 +1,46 @@
+<section class="h-100 gradient-form" style="background-color: #eee;">
+  <div class="container py-5 h-100">
+    <div class="row d-flex justify-content-center align-items-center h-100">
+      <div class="col-xl-10">
+        <div class="card rounded-3 text-black">
+          <div class="row g-0">
+            <div class="col-lg-6">
+              <div class="card-body p-md-5 mx-md-4">
+                <div class="text-center">
+                  <img src="2.png" style="width: 185px;" alt="logo">
+                  <h4 class="mt-1 mb-5 pb-1">Not Just a Bookstore. A Destination for Curious Minds.</h4>
+                </div>
+                <form [formGroup]="loginForm" (ngSubmit)="checklogin()">
+                  <p>Please login to your account</p>
+                  <div data-mdb-input-init class="form-outline mb-4">
+                    <input type="text" formControlName="Username" id="form2Example11" class="form-control"
+                      placeholder="Phone number or email address"  />
+                    <!-- <label class="form-label" for="form2Example11">Username</label> -->
+                  </div>
+                  <div data-mdb-input-init class="form-outline mb-4">
+                    <input type="password" formControlName="Password" id="form2Example22" class="form-control" placeholder="Password" />
+                    <!-- <label class="form-label" for="form2Example22">Password</label> -->
+                  </div>
+                  <div class="text-center pt-1 mb-5 pb-1">
+                    <button type="submit" data-mdb-button-init data-mdb-ripple-init class="btn btn-primary btn-block fa-lg gradient-custom-2 mb-3 w-100 p-3">Login</button> <br>
+                    <a class="text-muted text-decoration-none" href="#!">Forgot password?</a>
+                  </div>
+                  <div class="d-flex align-items-center justify-content-center pb-4">
+                    <p class="mb-0 me-2">Don't have an account?</p>
+                    <button  type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-outline-danger">Create new</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <div class="col-lg-6 d-flex align-items-center gradient-custom-2">
+              <div class="text-white px-3 py-4 p-md-5 mx-md-4">
+                <h4 class="mb-4">We are more than just a company</h4>
+                <p class="small mb-0">Imagine walking into a place where every book is carefully picked, every shelf is thoughtfully arranged, and every story feels like it’s waiting just for you.That’s what <b>ShelfWise</b> is all about.It’s more than just a place to browse books. It’s a personal space for readers—where curiosity meets comfort, and discovery is just a click away. Whether you're searching for your next favorite novel, a self-help guide, or something inspiring to end your day, ShelfWise brings the joy of reading to your fingertips.With a clean and simple design, you won’t feel lost. You’ll feel at home.No long waits. No clutter. Just shelves filled with books that match your taste, mood, and moments.Because at ShelfWise,<b>Every book has a purpose—and Every reader has a place.</b></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,20 @@
+<div class="row">
+<div class="col-md-2"></div>
+<div class="col-md-8">
+    <table class="table table-bordered">
+    <tr>
+        <th>productId</th>
+        <th>productPrice</th>
+        <th>phone number</th>
+        <th>delivery location</th>
+    </tr>
+    <tr *ngFor="let p of products">
+        <td>{{p.productId}}</td>
+        <td>{{p.productPrice}}</td>
+        <td>{{p.phone}}</td>
+        <td>{{p.address}}</td>
+    </tr>
+</table>
+</div>
+<div class="col-md-2"></div>
+</div>

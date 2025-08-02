@@ -1,0 +1,46 @@
+<div class="container-fluid">
+<br>
+<div class="row">
+<div class="col-md-3">
+<div class="card">
+<div class="card-title">
+<nav class="navbar navbar-dark">
+    <ul class="navbar-nav">
+        <li class="nav-item ms-5 mt-3 "><a class="nav-link text-black">Mythology</a></li>
+        <li class="nav-item ms-5 mt-3 "><a class="nav-link text-black">Philosophy</a></li>
+        <li class="nav-item ms-5 mt-3 "><a class="nav-link text-black">Religion (e.g., Hinduism, Christianity, Islam)</a></li>
+        <li class="nav-item ms-5 mt-3 "><a class="nav-link text-black">Meditation / Spirituality</a></li>
+    </ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card p-3 m-3">
+<div class="row g-4">
+   <ng-container *ngFor="let p of myproducts">
+<div class="col-md-3" *ngIf="p.productCategory=='religious'">
+        <a  (click)="opendetails(p.productId)">
+            <div class="card">
+            <div class="card-header">
+                <img [src]="p.productImage" class="img-fluid" height="150" alt="">
+            </div>
+            <div class="card-body">
+                <h6 class="card-title">{{p.productName}}</h6>
+                <p>
+                    {{p.productDescription}}
+                </p>
+            </div>
+            <div class="card-footer">
+                <p>Price &nbsp;&nbsp;&nbsp;&nbsp;   <label for="" class="badge bg-primary">{{p.productPrice |currency:'INR'}}</label></p>
+            </div>
+        </div>
+        </a>
+    </div>
+   </ng-container>
+    
+</div>
+</div>
+</div>
+</div>
+</div>

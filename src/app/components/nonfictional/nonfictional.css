@@ -1,0 +1,39 @@
+.card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body {
+  flex-grow: 1;
+}
+.card-header {
+  height: 280px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8f9fa; /* optional, helps align visuals */
+}
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-custom {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+nav{
+  position: sticky;
+  height: 50px;
+}
+ul{
+  position: relative;
+}
